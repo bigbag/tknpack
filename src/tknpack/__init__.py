@@ -18,7 +18,7 @@ from tknpack.core import (
 
 T = TypeVar("T", bound=BaseModel)
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 __all__ = [
     "Codec",
     "encode",

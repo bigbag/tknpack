@@ -1,15 +1,15 @@
 [project]
 name = "tknpack"
-version = "0.1.0"
+version = "0.1.1"
 description = "Token-optimized serialization for Pydantic models using TOON and PLOON formats"
 readme = "README.md"
-license = "MIT"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
 authors = [{ name = "Pavel Liashkov", email = "pavel.liashkov@protonmail.com" }]
 keywords = ["toon", "ploon", "serialization", "pydantic", "llm", "token-optimization"]
 classifiers = [
     "Development Status :: 3 - Alpha",
-    "License :: OSI Approved :: MIT License",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",

@@ -4,7 +4,7 @@
 [![pypi](https://img.shields.io/pypi/v/tknpack.svg)](https://pypi.python.org/pypi/tknpack)
 [![downloads](https://img.shields.io/pypi/dm/tknpack.svg)](https://pypistats.org/packages/tknpack)
 [![versions](https://img.shields.io/pypi/pyversions/tknpack.svg)](https://github.com/bigbag/tknpack)
-[![license](https://img.shields.io/github/license/bigbag/tknpack.svg)](https://github.com/bigbag/tknpack/blob/master/LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/bigbag/tknpack/blob/master/LICENSE)
 
 Token-optimized serialization for Pydantic models using TOON and PLOON formats. Reduce LLM token usage by up to 60% compared to JSON while maintaining full round-trip fidelity.
 
@@ -243,4 +243,4 @@ pydantic-ai model wrapper that encodes tool results automatically.
 
 ## License
 
-MIT License - see [LICENSE](LICENSE) file.
+[MITNC-1.0](LICENSE).
